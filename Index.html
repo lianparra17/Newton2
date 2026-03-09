@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprende las tres leyes fundamentales del movimiento de Isaac Newton con ejemplos prácticos y aplicaciones tecnológicas">
+    <meta name="keywords" content="Newton, física, leyes del movimiento, inercia, fuerza, acción y reacción">
+    <title>Las Tres Leyes del Movimiento de Newton</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta name="theme-color" content="#1a1f35">
+    <meta name="color-scheme" content="light dark">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        :root { --primary-color: #2d4a87; --secondary-color: #1a1f35; --accent-color: #4fc3f7; --text-color: #333; --light-text: #f8f9fa; --dark-bg: #1a237e; --light-bg: #f5f5f5; --card-bg: #ffffff; --box-shadow: 0 4px 6px rgba(0,0,0,0.1); --transition: all 0.3s ease; --border-radius: 8px; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Roboto', sans-serif; line-height: 1.6; color: var(--text-color); background-color: var(--light-bg); overflow-x: hidden; min-height: 100vh; display: flex; flex-direction: column; }
+        .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        h1,h2,h3,h4,h5,h6 { font-family: 'Poppins', sans-serif; font-weight: 600; line-height: 1.2; margin-bottom: 1rem; color: var(--secondary-color); }
+        a { color: var(--primary-color); text-decoration: none; transition: var(--transition); }
+        a:hover { color: var(--accent-color); }
+        .py-5 { padding-top: 3rem; padding-bottom: 3rem; }
+        .bg-light { background-color: var(--light-bg); }
+        .text-center { text-align: center; }
+        .mt-3 { margin-top: 1rem; }
+        .mb-4 { margin-bottom: 1.5rem; }
+    </style>
+</head>
+<body>
+    <header id="header" class="header-animated">
+        <nav class="container">
+            <div class="logo"><i class="fas fa-atom"></i> Newton Laws</div>
+            <ul class="nav-links">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#primera-ley" class="nav-link">Primera Ley</a></li>
+                <li><a href="#segunda-ley" class="nav-link">Segunda Ley</a></li>
+                <li><a href="#tercera-ley" class="nav-link">Tercera Ley</a></li>
+                <li><a href="#video" class="nav-link">Video</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-background"><div class="particles-container"><div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div></div></div>
+        <div class="container">
+            <div class="hero-content fade-in-up">
+                <div class="hero-icon bounce-animation"><i class="fas fa-rocket"></i></div>
+                <h1 class="hero-title">Las Tres Leyes del Movimiento de Newton</h1>
+                <p class="hero-subtitle">Descubre los fundamentos que gobiernan el movimiento en nuestro universo</p>
+                <p class="hero-description">Explora las leyes fundamentales de la física formuladas por Isaac Newton en 1687, que revolucionaron nuestra comprensión del movimiento y siguen siendo la base de la ingeniería y tecnología moderna.</p>
+                <div class="hero-buttons">
+                    <a href="#primera-ley" class="btn-primary pulse-animation"><i class="fas fa-play"></i> Comenzar Exploración</a>
+                    <a href="#video" class="btn-secondary"><i class="fas fa-video"></i> Ver Video Educativo</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator"><div class="scroll-arrow"></div></div>
+    </section>
+
+    <section id="primera-ley" class="law-section py-5">
+        <div class="container"><div class="law-content animate-slide-left">
+            <div class="law-header mb-5"><div class="law-number">1</div><div class="law-title-container"><h2 class="law-title">Primera Ley de Newton</h2><h3 class="law-subtitle">Ley de la Inercia</h3></div></div>
+            <div class="law-body">
+                <div class="law-explanation">
+                    <div class="explanation-card hover-lift"><div class="card-icon rotate-on-hover"><i class="fas fa-arrow-right"></i></div><h4>Enunciado Científico</h4><p class="law-statement">"Un objeto en reposo permanece en reposo, y un objeto en movimiento permanece en movimiento rectilíneo uniforme, a menos que actúe sobre él una fuerza externa neta."</p></div>
+                    <div class="explanation-card hover-lift"><div class="card-icon rotate-on-hover"><i class="fas fa-lightbulb"></i></div><h4>Explicación Didáctica</h4><p>Los objetos tienen una propiedad llamada <strong>inercia</strong>, que es su tendencia natural a mantener su estado de movimiento. Esta ley establece el concepto de sistema de referencia inercial.</p></div>
+                </div>
+                <div class="law-visual"><div class="visual-container scale-on-hover"><div class="visual-icon"><i class="fas fa-car"></i></div><h4>Aplicación Práctica</h4><p><strong>Sistema de seguridad vehicular:</strong> Cuando un automóvil frena súbitamente, los pasajeros tienden a continuar su movimiento hacia adelante por inercia. Los cinturones de seguridad proporcionan la fuerza externa necesaria para cambiar este estado de movimiento.</p></div></div>
+                <div class="law-impact"><div class="impact-card hover-grow"><div class="impact-icon"><i class="fas fa-industry"></i></div><h4>Relevancia Tecnológica</h4><ul class="impact-list"><li><strong>Ingeniería Automotriz:</strong> Diseño de sistemas de seguridad pasiva y activa</li><li><strong>Tecnología Espacial:</strong> Navegación inercial en satélites y sondas espaciales</li><li><strong>Transporte Ferroviario:</strong> Cálculo de distancias de frenado y aceleración</li></ul></div></div>
+            </div>
+        </div></div>
+    </section>
+
+    <section id="segunda-ley" class="law-section py-5 bg-light">
+        <div class="container"><div class="law-content animate-slide-right">
+            <div class="law-header mb-5"><div class="law-number">2</div><div class="law-title-container"><h2 class="law-title">Segunda Ley de Newton</h2><h3 class="law-subtitle">Ley Fundamental de la Dinámica</h3></div></div>
+            <div class="law-body">
+                <div class="law-explanation">
+                    <div class="explanation-card hover-lift"><div class="card-icon rotate-on-hover"><i class="fas fa-calculator"></i></div><h4>Formulación Matemática</h4><p class="law-statement">"La aceleración de un objeto es directamente proporcional a la fuerza neta aplicada e inversamente proporcional a su masa."</p><div class="formula-container"><span class="formula"><strong>F = m × a</strong></span><span class="formula-description">Donde F=Fuerza, m=masa, a=aceleración</span></div></div>
+                    <div class="explanation-card hover-lift"><div class="card-icon rotate-on-hover"><i class="fas fa-balance-scale"></i></div><h4>Interpretación Física</h4><p>Esta ley cuantifica la relación causal entre fuerza y movimiento. Establece que la <strong>aceleración</strong> es el resultado observable de aplicar una fuerza neta sobre un objeto con masa determinada.</p></div>
+                </div>
+                <div class="law-visual"><div class="visual-container scale-on-hover"><div class="visual-icon"><i class="fas fa-shopping-cart"></i></div><h4>Demostración Cotidiana</h4><p><strong>Experimento del carrito de compras:</strong> Un carrito vacío (menor masa) acelera fácilmente con poca fuerza aplicada. El mismo carrito cargado (mayor masa) requiere significativamente más fuerza para lograr la misma aceleración.</p></div></div>
+                <div class="law-impact"><div class="impact-card hover-grow"><div class="impact-icon"><i class="fas fa-rocket"></i></div><h4>Aplicaciones en Ingeniería</h4><ul class="impact-list"><li><strong>Industria Automotriz:</strong> Cálculo de potencia requerida en motores y sistemas de frenado</li><li><strong>Ingeniería Aeroespacial:</strong> Diseño de propulsores y cálculo de trayectorias</li><li><strong>Ingeniería Civil:</strong> Análisis de cargas dinámicas en estructuras</li></ul></div></div>
+            </div>
+        </div></div>
+    </section>
+
+    <section id="tercera-ley" class="law-section py-5">
+        <div class="container"><div class="law-content animate-slide-left">
+            <div class="law-header mb-5"><div class="law-number">3</div><div class="law-title-container"><h2 class="law-title">Tercera Ley de Newton</h2><h3 class="law-subtitle">Ley de Acción y Reacción</h3></div></div>
+            <div class="law-body">
+                <div class="law-explanation">
+                    <div class="explanation-card hover-lift"><div class="card-icon rotate-on-hover"><i class="fas fa-exchange-alt"></i></div><h4>Principio de Interacción</h4><p class="law-statement">"Por cada acción hay una reacción igual en magnitud y opuesta en dirección." Las fuerzas siempre se presentan en pares de interacción mutua entre objetos.</p></div>
+                    <div class="explanation-card hover-lift"><div class="card-icon rotate-on-hover"><i class="fas fa-handshake"></i></div><h4>Naturaleza de las Fuerzas</h4><p>Esta ley revela que las fuerzas son <strong>interacciones mutuas</strong>. No puede existir una fuerza aislada; siempre actúan en pares sobre objetos diferentes, con igual magnitud pero direcciones opuestas.</p></div>
+                </div>
+                <div class="law-visual"><div class="visual-container scale-on-hover"><div class="visual-icon"><i class="fas fa-walking"></i></div><h4>Análisis Biomecánico</h4><p><strong>Mecanismo de la locomoción:</strong> Durante la marcha, el pie ejerce una fuerza hacia atrás y abajo sobre el suelo. Simultáneamente, el suelo ejerce una fuerza igual hacia adelante y arriba sobre el pie, propulsando el cuerpo hacia adelante.</p></div></div>
+                <div class="law-impact"><div class="impact-card hover-grow"><div class="impact-icon"><i class="fas fa-plane"></i></div><h4>Tecnologías de Propulsión</h4><ul class="impact-list"><li><strong>Propulsión a Reacción:</strong> Motores de avión y cohetes expulsan gases a alta velocidad</li><li><strong>Propulsión Naval:</strong> Hélices y sistemas de chorro de agua</li><li><strong>Robótica Móvil:</strong> Sistemas de locomoción y manipulación robótica</li></ul></div></div>
+            </div>
+        </div></div>
+    </section>
+
+    <section id="video" class="video-section py-5">
+        <div class="particles-container"><div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div><div class="particle"></div></div>
+        <div class="container">
+            <div class="video-header animate-fade-in"><h2>Contenido Audiovisual Educativo</h2><p>Observa las leyes de Newton aplicadas en situaciones reales a través de videos explicativos</p></div>
+            <div class="video-container">
+                <div class="video-wrapper">
+                    <div id="youtube-player" class="video-player">
+                        <div class="video-placeholder"><div class="video-icon"><i class="fab fa-youtube"></i></div><p class="video-instructions"><i class="fas fa-play-circle"></i> Haz clic para cargar un video</p></div>
+                        <div class="video-loading" style="display: none;"><div class="spinner"></div></div>
+                    </div>
+                </div>
+                <div class="video-admin-panel">
+                    <h4>Configuración de Video</h4>
+                    <div class="input-group">
+                        <label for="youtube-url">URL de YouTube:</label>
+                        <input type="url" id="youtube-url" placeholder="Ej: https://www.youtube.com/watch?v=dQw4w9WgXcQ" class="url-input">
+                        <button id="load-video" class="load-btn"><i class="fas fa-play"></i> Cargar Video</button>
+                    </div>
+                    <p class="video-instructions mt-3"><i class="fas fa-info-circle"></i> Copia y pega la URL de cualquier video de YouTube</p>
+                </div>
+            </div>
+            <div class="video-suggestions mt-5">
+                <h4 class="text-center mb-4">Videos Recomendados</h4>
+                <div class="suggestions-grid">
+                    <div class="suggestion-card" data-video-id="iH48Lc7wq0U"><div class="suggestion-thumbnail"><img src="https://img.youtube.com/vi/iH48Lc7wq0U/mqdefault.jpg" alt="Leyes de Newton"><div class="play-icon"><i class="fas fa-play"></i></div></div><div class="suggestion-info"><h5>Las Tres Leyes de Newton Explicadas</h5><p>Una explicación clara de las leyes del movimiento</p></div></div>
+                    <div class="suggestion-card" data-video-id="kKKM8Y-u7ds"><div class="suggestion-thumbnail"><img src="https://img.youtube.com/vi/kKKM8Y-u7ds/mqdefault.jpg" alt="Aplicaciones de las Leyes de Newton"><div class="play-icon"><i class="fas fa-play"></i></div></div><div class="suggestion-info"><h5>Aplicaciones en la Vida Real</h5><p>Cómo se aplican las leyes de Newton en situaciones cotidianas</p></div></div>
+                    <div class="suggestion-card" data-video-id="LEHR8YQNm_Q"><div class="suggestion-thumbnail"><img src="https://img.youtube.com/vi/LEHR8YQNm_Q/mqdefault.jpg" alt="Experimentos de Física"><div class="play-icon"><i class="fas fa-play"></i></div></div><div class="suggestion-info"><h5>Experimentos Prácticos</h5><p>Demostraciones prácticas de las leyes del movimiento</p></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><div class="footer-logo"><i class="fas fa-atom"></i> Newton Laws</div><p class="footer-description">Proyecto educativo interactivo sobre las leyes fundamentales del movimiento formuladas por Sir Isaac Newton para la comprensión de la física clásica.</p></div>
+                <div class="footer-section"><h4>Autores</h4><div class="authors"><div class="author"><i class="fas fa-user-graduate"></i><span>Lian Parra</span></div><div class="author"><i class="fas fa-user-graduate"></i><span>Yulieth Caro</span></div></div><p class="authors-note">Aprendices Sena - Proyecto Académico</p></div>
+                <div class="footer-section"><h4>Contenido Académico</h4><ul class="footer-links"><li><a href="#primera-ley">Ley de Inercia</a></li><li><a href="#segunda-ley">Ley de Fuerza (F=ma)</a></li><li><a href="#tercera-ley">Ley de Acción y Reacción</a></li><li><a href="#video">Material Audiovisual</a></li></ul></div>
+                <div class="footer-section"><h4>Recursos del Proyecto</h4><button id="download-project" class="download-btn"><i class="fas fa-download"></i> Descargar Proyecto Completo</button><p class="download-info">Incluye código fuente HTML, CSS, JavaScript y recursos multimedia</p><div class="download-status"><small>Preparando descarga...</small></div></div>
+            </div>
+            <div class="footer-bottom"><div class="footer-divider"></div><div class="footer-bottom-content"><p>&copy; 2024 Newton Laws Educational Project. Material académico de uso educativo.</p></div></div>
+        </div>
+    </footer>
+
+    <div id="notification-modal" class="modal">
+        <div class="modal-content"><span class="modal-close">&times;</span><div class="modal-icon"><i class="fas fa-info-circle"></i></div><div class="modal-body"><h3 id="modal-title">Información</h3><p id="modal-message">Mensaje del sistema</p></div><div class="modal-actions"><button id="modal-confirm" class="btn-primary">Aceptar</button></div></div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        let currentVideoId = '';
+        let player, loadBtn, urlInput, videoPlaceholder;
+        function extractVideoId(url) {
+            if (!url) return null;
+            const patterns = [/(?:youtube\.com\/(?:[^\/]+\/.+\/|(?:v|e(?:mbed)?)\/|.*[?&]v=)|youtu\.be\/)([^"&?\/\s]{11})/i, /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|&v=)([^#&?]*).*/];
+            for (const pattern of patterns) { const match = url.match(pattern); if (match) { const id = match[1] || match[2]; if (id && id.length === 11) return id; } }
+            return null;
+        }
+        function showLoadingState() { if (!player) return; player.innerHTML = '<div class="video-loading" style="display:flex;flex-direction:column;justify-content:center;align-items:center;height:100%;background:rgba(0,0,0,0.7);border-radius:12px;color:white;"><div class="spinner" style="width:50px;height:50px;border:5px solid rgba(255,255,255,0.3);border-radius:50%;border-top-color:#3b82f6;animation:spin 1s ease-in-out infinite;margin-bottom:15px;"></div><p style="margin:0;font-size:1.1rem;">Cargando video...</p></div>'; }
+        function showErrorState(message) { if (!player) return; player.innerHTML = '<div style="display:flex;flex-direction:column;justify-content:center;align-items:center;height:100%;background:rgba(239,68,68,0.1);border:1px solid rgba(239,68,68,0.3);border-radius:12px;padding:20px;text-align:center;color:#fecaca;"><i class="fas fa-exclamation-triangle" style="font-size:2.5rem;margin-bottom:15px;color:#f87171;"></i><h3 style="margin:0 0 10px 0;color:#fecaca;">Error al cargar el video</h3><p style="margin:0;color:#fca5a5;">'+(message||'Intenta con otra URL de YouTube')+'</p></div>'; }
+        function loadVideo(videoId, showLoading) {
+            if (!videoId || !player) return;
+            currentVideoId = videoId;
+            if (urlInput && urlInput.value) localStorage.setItem('lastVideoUrl', urlInput.value);
+            if (showLoading !== false) showLoadingState();
+            if (videoPlaceholder) videoPlaceholder.style.display = 'none';
+            setTimeout(function() {
+                try { player.innerHTML = '<iframe id="youtube-iframe" width="100%" height="100%" src="https://www.youtube.com/embed/'+videoId+'?autoplay=1&rel=0&enablejsapi=1&origin='+window.location.origin+'" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="border-radius:12px;" onload="this.style.opacity=1"></iframe>';
+                } catch(e) { showErrorState('Error inesperado'); }
+            }, showLoading !== false ? 500 : 0);
+        }
+        function initVideoPlayer() {
+            player = document.getElementById('youtube-player');
+            loadBtn = document.getElementById('load-video');
+            urlInput = document.getElementById('youtube-url');
+            videoPlaceholder = document.querySelector('.video-placeholder');
+            if (!player || !loadBtn || !urlInput || !videoPlaceholder) return;
+            var lastUrl = localStorage.getItem('lastVideoUrl');
+            if (lastUrl) { urlInput.value = lastUrl; var vid = extractVideoId(lastUrl); if (vid) loadVideo(vid, false); }
+            function handleLoad(e) { e.preventDefault(); var url = urlInput.value.trim(); if (!url) { showErrorState('Ingresa una URL'); return; } var vid = extractVideoId(url); if (!vid) { showErrorState('URL no válida'); return; } loadVideo(vid); }
+            loadBtn.addEventListener('click', handleLoad);
+            urlInput.addEventListener('keypress', function(e) { if (e.key==='Enter') { e.preventDefault(); handleLoad(e); } });
+            urlInput.addEventListener('paste', function() { setTimeout(function() { var t = urlInput.value.trim(); if (t) { var v = extractVideoId(t); if (v) loadVideo(v); } }, 10); });
+            document.querySelectorAll('.suggestion-card').forEach(function(card) {
+                card.addEventListener('click', function() { var vid = this.getAttribute('data-video-id'); if (vid) { var u = 'https://www.youtube.com/watch?v='+vid; if (urlInput) { urlInput.value = u; localStorage.setItem('lastVideoUrl', u); } loadVideo(vid); } });
+                card.setAttribute('tabindex', '0');
+            });
+            videoPlaceholder.style.cursor = 'pointer';
+            videoPlaceholder.addEventListener('click', function() { var v = 'iH48Lc7wq0U'; if (urlInput) urlInput.value = 'https://www.youtube.com/watch?v='+v; loadVideo(v); });
+        }
+        var s = document.createElement('style'); s.textContent = '#youtube-iframe{opacity:0;transition:opacity 0.3s ease-in-out}@keyframes spin{to{transform:rotate(360deg)}}'; document.head.appendChild(s);
+        initVideoPlayer();
+    });
+    </script>
+</body>
+</html>
